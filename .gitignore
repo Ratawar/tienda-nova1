@@ -1,0 +1,19 @@
+# Archivos que crea el sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Configuración personal del editor
+.vscode/
+.idea/
+
+# Registros y respaldos
+*.log
+*.bak
+
+# Dependencias (si el proyecto llega a usar Composer o npm, se instalan, no se suben)
+vendor/
+node_modules/
+
+# Credenciales reales (nunca se suben al repositorio)
+.env

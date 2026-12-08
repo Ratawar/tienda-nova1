@@ -1,0 +1,21 @@
+# Revisión automática: comprueba que ningún archivo PHP tenga errores de sintaxis.
+# Se ejecuta en cada pull request y en cada push a main. El resultado aparece en la pestaña "Checks".
+name: Revision PHP
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  sintaxis:
+    runs-on: ubuntu-latest   # esta máquina ya trae PHP instalado
+    steps:
+      - name: Descargar el código del repositorio
+        uses: actions/checkout@v6
+
+      - name: Revisar la sintaxis de cada archivo PHP
+        run: |
+          for archivo in $(find . -name "*.php"); do
+            php -l "$archivo"
+          done
