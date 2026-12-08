@@ -25,4 +25,4 @@ Permite registrar productos, clientes y compras, revisar la disponibilidad de lo
 
 | Integrante | Usuario GitHub | Rol |
 |---|---|---|
-| Nombre Apellido | @usuario | Propietario, desarrollo y autorrevisión |
+| Eduardo Ramirez | @ratawar | Propietario, desarrollo y autorrevisión |
